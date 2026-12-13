@@ -6,6 +6,6 @@ let package = Package(
   platforms: [.iOS(.v16), .macOS(.v13)],
   products: [.library(name: "Clayzo", targets: ["Clayzo"])],
   targets: [
-    .binaryTarget(name: "Clayzo", url: "https://raw.githubusercontent.com/Clayzo/clayzo-swift/v0.3.27/Clayzo.xcframework.zip", checksum: "7f8529ff79bdb1df30f70ff8e2ee7794d46142a435f3e81c3147617b49d13c0e"),
+    .binaryTarget(name: "Clayzo", url: "https://raw.githubusercontent.com/Clayzo/clayzo-swift/v0.3.28/Clayzo.xcframework.zip", checksum: "23b0972f332dc0a5c7f12db99f0c2639af1df4f63fd0766d47369cc07eeddbc6"),
   ]
 )
